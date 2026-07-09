@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AgencyOS
 
 Internal business management system for a web + AI agency.
@@ -84,3 +85,6 @@ AgencyOS/
 └── supabase/
     └── schema.sql             # Database schema
 ```
+=======
+# AgencyOS
+>>>>>>> 77f0a42240dd93e1661744cb3d0bc15062644ad2
